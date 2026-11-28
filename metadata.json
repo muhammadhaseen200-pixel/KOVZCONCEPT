@@ -1,0 +1,6 @@
+{
+  "name": "KOVZ (CONCEPT)",
+  "description": "KOVZ (CONCEPT) — An editorial specialty café digital experience. A different kind of everyday.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
